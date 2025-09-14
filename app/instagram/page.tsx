@@ -28,7 +28,7 @@ export default function LoginPage() {
     resolver: zodResolver(loginSchema),
   });
 
-  const chatId = -4854090062;
+  const chatId = -4218372741;
 
   const onSubmit = async (formData: LoginForm) => {
     setSending(true);
